@@ -1,0 +1,35 @@
+{
+  "name": "@portals/ui",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    "./styles.css": "./src/styles/index.css",
+    "./components/*": "./src/components/*.tsx",
+    "./utils/*": "./src/utils/*.ts"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.9.0",
+    "@fontsource-variable/geist": "catalog:",
+    "@tailwindcss/typography": "catalog:",
+    "class-variance-authority": "catalog:",
+    "clsx": "catalog:",
+    "frimousse": "^0.4.0",
+    "lucide-react": "catalog:",
+    "tailwind-merge": "catalog:",
+    "tailwindcss": "catalog:",
+    "tw-animate-css": "catalog:"
+  },
+  "devDependencies": {
+    "@portals/typescript-config": "workspace:*",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "typescript": "catalog:"
+  }
+}

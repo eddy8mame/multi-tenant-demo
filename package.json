@@ -1,0 +1,47 @@
+{
+  "name": "portals",
+  "author": "",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:client": "turbo run dev --filter=client",
+    "dev:assistant": "turbo run dev --filter=assistant",
+    "dev:staff": "turbo run dev --filter=staff",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:client": "vitest --project client",
+    "test:assistant": "vitest --project assistant",
+    "test:staff": "vitest --project staff",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.0.9",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "eslint": "catalog:",
+    "husky": "^9.1.7",
+    "jsdom": "^31.0.1",
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "turbo": "^2.11.13",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@portals/core",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    "./auth": "./src/auth/service.ts",
+    "./auth/demo-password": "./src/auth/demo-password.ts",
+    "./tenants": "./src/tenants/service.ts",
+    "./tenants/schema": "./src/tenants/schema.ts"
+  },
+  "dependencies": {
+    "@upstash/redis": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@portals/typescript-config": "workspace:*",
+    "@portals/vitest-config": "workspace:*",
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  },
+  "type": "module"
+}

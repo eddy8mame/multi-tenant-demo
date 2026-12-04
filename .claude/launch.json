@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "client",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "client", "dev"],
+      "port": 3100
+    },
+    {
+      "name": "staff",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "staff", "dev"],
+      "port": 3300
+    }
+  ]
+}

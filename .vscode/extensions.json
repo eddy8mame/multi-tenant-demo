@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    // TS formatters and linters
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    // TS
+    "ms-vscode.vscode-typescript-next",
+    "yoavbls.pretty-ts-errors",
+    // Tailwind
+    "bradlc.vscode-tailwindcss",
+    // QOL
+    "oderwat.indent-rainbow",
+    "streetsidesoftware.code-spell-checker",
+    "naumovs.color-highlight",
+    "usernamehw.errorlens",
+    "Gruntfuggly.todo-tree",
+    // Docker
+    "ms-azuretools.vscode-docker"
+  ]
+}

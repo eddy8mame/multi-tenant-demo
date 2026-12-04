@@ -21,7 +21,7 @@ function Login() {
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-b from-page-from to-page-to p-4 text-center text-page-foreground">
-      <h1 className="text-3xl font-bold">Staff Login</h1>
+      <h1 className="text-4xl font-bold">Staff Login</h1>
       <form
         method="post"
         className="mt-6 flex w-full max-w-xs flex-col items-center gap-3"

@@ -17,8 +17,9 @@ import {
   DialogTitle,
   DialogTrigger,
 } from '@portals/ui/components/dialog';
+import { Spinner } from '@portals/ui/components/spinner';
 import { themeVars } from '@portals/ui/utils/page-theme';
-import { Loader2, Trash2 } from 'lucide-react';
+import { Trash2 } from 'lucide-react';
 
 export const cardClass =
   'gap-6 border text-base shadow-sm ring-0 [--card-spacing:--spacing(6)]';
@@ -54,11 +55,7 @@ export function TenantCard({ tenant, isDeleting, onDelete }: TenantCardProps) {
                 />
               }
             >
-              {isDeleting ? (
-                <Loader2 className="h-5 w-5 animate-spin" />
-              ) : (
-                <Trash2 className="h-5 w-5" />
-              )}
+              {isDeleting ? <Spinner /> : <Trash2 className="h-5 w-5" />}
             </DialogTrigger>
             <DialogContent showCloseButton={false}>
               <DialogHeader>

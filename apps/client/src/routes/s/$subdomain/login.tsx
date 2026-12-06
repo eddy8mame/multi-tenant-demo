@@ -5,6 +5,7 @@ import {
 } from '#/routes/s/$subdomain/-components/SubdomainNav';
 import { Button } from '@portals/ui/components/button';
 import { Input } from '@portals/ui/components/input';
+import { Spinner } from '@portals/ui/components/spinner';
 import { useMutation } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
 
@@ -63,10 +64,11 @@ function Login() {
           <Button
             type="submit"
             size="lg"
+            variant="outline"
             className="px-4"
             disabled={login.isPending}
           >
-            {login.isPending ? 'Logging in...' : 'Log in'}
+            {login.isPending ? <Spinner /> : 'Log in'}
           </Button>
         </form>
         {login.data?.ok === false && (

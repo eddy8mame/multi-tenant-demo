@@ -13,6 +13,7 @@ import {
 } from '@portals/core/tenants/schema';
 import type { UpdateTenantInput } from '@portals/core/tenants/schema';
 import { Button } from '@portals/ui/components/button';
+import { Spinner } from '@portals/ui/components/spinner';
 import { MIN_CONTRAST, themeContrast } from '@portals/ui/utils/page-theme';
 import { useForm } from '@tanstack/react-form';
 import { useMutation } from '@tanstack/react-query';
@@ -193,11 +194,13 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
             className="w-full rounded-md px-4 shadow-xs hover:bg-primary/90"
             disabled={!canSubmit || !hasChanges}
           >
-            {isSubmitting
-              ? 'Saving...'
-              : justSaved && !hasChanges
-                ? 'Changes Saved'
-                : 'Save Changes'}
+            {isSubmitting ? (
+              <Spinner />
+            ) : justSaved && !hasChanges ? (
+              'Changes Saved'
+            ) : (
+              'Save Changes'
+            )}
           </Button>
         )}
       </form.Subscribe>

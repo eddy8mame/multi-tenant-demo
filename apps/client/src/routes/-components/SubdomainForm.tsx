@@ -12,6 +12,7 @@ import {
   tenantThemeSchema,
 } from '@portals/core/tenants/schema';
 import { Button } from '@portals/ui/components/button';
+import { Spinner } from '@portals/ui/components/spinner';
 import { MIN_CONTRAST, themeContrast } from '@portals/ui/utils/page-theme';
 import { useForm } from '@tanstack/react-form';
 import { useMutation } from '@tanstack/react-query';
@@ -165,7 +166,7 @@ export function SubdomainForm() {
             className="w-full rounded-md px-4 shadow-xs hover:bg-primary/90"
             disabled={!canSubmit || !isFilled}
           >
-            {isSubmitting ? 'Creating...' : 'Create Subdomain'}
+            {isSubmitting ? <Spinner /> : 'Create Subdomain'}
           </Button>
         )}
       </form.Subscribe>

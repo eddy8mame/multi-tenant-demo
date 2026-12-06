@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react';
+import { useIdleTimer } from 'react-idle-timer';
+
 import { Button } from '@portals/ui/components/button';
 import {
   Dialog,
@@ -7,8 +10,6 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@portals/ui/components/dialog';
-import { useEffect, useState } from 'react';
-import { useIdleTimer } from 'react-idle-timer';
 
 import { keepAliveFn, logoutFn } from '../-operations';
 import { CursorCountdown } from './CursorCountdown';

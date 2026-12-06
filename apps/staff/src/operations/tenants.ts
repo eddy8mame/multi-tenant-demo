@@ -1,9 +1,11 @@
-import { authMiddleware } from '#/lib/auth';
-import { deleteTenant, listTenants } from '@portals/core/tenants';
-import { tenantIdSchema } from '@portals/core/tenants/schema';
 import { queryOptions, mutationOptions } from '@tanstack/react-query';
 import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
+
+import { deleteTenant, listTenants } from '@portals/core/tenants';
+import { tenantIdSchema } from '@portals/core/tenants/schema';
+
+import { authMiddleware } from '#/lib/auth';
 
 export const tenantQueries = {
   all: () => ['tenants'] as const,

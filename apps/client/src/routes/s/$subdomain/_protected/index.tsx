@@ -1,11 +1,12 @@
+import { useSuspenseQuery } from '@tanstack/react-query';
+import { createFileRoute, Link } from '@tanstack/react-router';
+
 import { ROOT_DOMAIN } from '#/lib/subdomain';
 import { tenantQueries } from '#/operations/tenants';
 import {
   SubdomainNav,
   subdomainNavLinkClass,
 } from '#/routes/s/$subdomain/-components/SubdomainNav';
-import { useSuspenseQuery } from '@tanstack/react-query';
-import { createFileRoute, Link } from '@tanstack/react-router';
 
 import { LogoutButton } from './-components/LogoutButton';
 

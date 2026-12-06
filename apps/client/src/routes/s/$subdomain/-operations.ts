@@ -1,12 +1,14 @@
-import { SESSION_COOKIE } from '#/lib/auth';
-import { extractSubdomain, PROTOCOL } from '#/lib/subdomain';
-import { createSession, redeemHandoff, SESSION_TTL } from '@portals/core/auth';
-import { isDemoPassword } from '@portals/core/auth/demo-password';
-import { getTenantBySubdomain } from '@portals/core/tenants';
 import { notFound } from '@tanstack/react-router';
 import { createServerFn } from '@tanstack/react-start';
 import { getRequestUrl, setCookie } from '@tanstack/react-start/server';
 import z from 'zod';
+
+import { createSession, redeemHandoff, SESSION_TTL } from '@portals/core/auth';
+import { isDemoPassword } from '@portals/core/auth/demo-password';
+import { getTenantBySubdomain } from '@portals/core/tenants';
+
+import { SESSION_COOKIE } from '#/lib/auth';
+import { extractSubdomain, PROTOCOL } from '#/lib/subdomain';
 
 async function getRequestTenant() {
   const subdomain = extractSubdomain(getRequestUrl().hostname);

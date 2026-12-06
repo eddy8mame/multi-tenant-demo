@@ -1,3 +1,6 @@
+import { Smile } from 'lucide-react';
+import { useState } from 'react';
+
 import { Button } from '@portals/ui/components/button';
 import {
   EmojiPicker,
@@ -11,8 +14,6 @@ import {
   PopoverTrigger,
   PopoverContent,
 } from '@portals/ui/components/popover';
-import { Smile } from 'lucide-react';
-import { useState } from 'react';
 
 interface IconPickerProps {
   id: string;

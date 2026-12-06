@@ -1,9 +1,11 @@
-import { ROOT_DOMAIN } from '#/lib/domain';
-import { tenantMutations, tenantQueries } from '#/operations/tenants';
-import { Card, CardContent } from '@portals/ui/components/card';
 import { useMutation, useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
 import { useState } from 'react';
+
+import { Card, CardContent } from '@portals/ui/components/card';
+
+import { ROOT_DOMAIN } from '#/lib/domain';
+import { tenantMutations, tenantQueries } from '#/operations/tenants';
 
 import { DashboardHeader } from './-components/DashboardHeader';
 import { TenantCard, cardClass } from './-components/TenantCard';

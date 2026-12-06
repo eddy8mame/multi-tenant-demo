@@ -1,9 +1,6 @@
-import { FieldMessage, showError } from '#/components/form-fields/FieldMessage';
-import { IconPicker } from '#/components/form-fields/IconPicker';
-import { SubdomainInput } from '#/components/form-fields/SubdomainInput';
-import { ThemePicker } from '#/components/form-fields/ThemePicker';
-import { ROOT_DOMAIN } from '#/lib/subdomain';
-import { tenantMutations } from '#/operations/tenants';
+import { useForm } from '@tanstack/react-form';
+import { useMutation } from '@tanstack/react-query';
+
 import type { TenantError } from '@portals/core/tenants';
 import {
   DEFAULT_THEME,
@@ -14,8 +11,13 @@ import {
 import { Button } from '@portals/ui/components/button';
 import { Spinner } from '@portals/ui/components/spinner';
 import { MIN_CONTRAST, themeContrast } from '@portals/ui/utils/page-theme';
-import { useForm } from '@tanstack/react-form';
-import { useMutation } from '@tanstack/react-query';
+
+import { FieldMessage, showError } from '#/components/form-fields/FieldMessage';
+import { IconPicker } from '#/components/form-fields/IconPicker';
+import { SubdomainInput } from '#/components/form-fields/SubdomainInput';
+import { ThemePicker } from '#/components/form-fields/ThemePicker';
+import { ROOT_DOMAIN } from '#/lib/subdomain';
+import { tenantMutations } from '#/operations/tenants';
 
 const tenantErrorMessages: Record<TenantError, string> = {
   taken: 'This subdomain is already taken',

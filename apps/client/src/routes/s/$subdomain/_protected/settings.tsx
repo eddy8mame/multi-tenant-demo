@@ -1,4 +1,7 @@
 // routes/s/$subdomain/_protected/settings
+import { useSuspenseQuery } from '@tanstack/react-query';
+import { createFileRoute, Link } from '@tanstack/react-router';
+
 import { ROOT_DOMAIN } from '#/lib/subdomain';
 import { tenantQueries } from '#/operations/tenants';
 import {
@@ -6,8 +9,6 @@ import {
   subdomainNavLinkClass,
 } from '#/routes/s/$subdomain/-components/SubdomainNav';
 import { TenantSettingsForm } from '#/routes/s/$subdomain/_protected/-components/TenantSettingsForm';
-import { useSuspenseQuery } from '@tanstack/react-query';
-import { createFileRoute, Link } from '@tanstack/react-router';
 
 export const Route = createFileRoute('/s/$subdomain/_protected/settings')({
   component: TenantSettings,

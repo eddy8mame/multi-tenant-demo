@@ -1,7 +1,9 @@
-import { authMiddleware, SESSION_COOKIE } from '#/lib/auth';
-import { deleteSession, keepSessionAlive } from '@portals/core/auth';
 import { createServerFn } from '@tanstack/react-start';
 import { deleteCookie, getCookie } from '@tanstack/react-start/server';
+
+import { deleteSession, keepSessionAlive } from '@portals/core/auth';
+
+import { authMiddleware, SESSION_COOKIE } from '#/lib/auth';
 
 export const requireSessionFn = createServerFn()
   .middleware([authMiddleware])

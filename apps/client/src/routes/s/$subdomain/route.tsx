@@ -1,10 +1,12 @@
+import { useQueryClient, useSuspenseQuery } from '@tanstack/react-query';
+import { createFileRoute, Outlet } from '@tanstack/react-router';
+
+import { themeVars } from '@portals/ui/utils/page-theme';
+
 import { PageNotFound } from '#/components/not-found/PageNotFound';
 import { ROOT_DOMAIN } from '#/lib/subdomain';
 import { tenantQueries } from '#/operations/tenants';
 import { TenantNotFound } from '#/routes/s/$subdomain/-components/TenantNotFound';
-import { themeVars } from '@portals/ui/utils/page-theme';
-import { useQueryClient, useSuspenseQuery } from '@tanstack/react-query';
-import { createFileRoute, Outlet } from '@tanstack/react-router';
 
 export const Route = createFileRoute('/s/$subdomain')({
   loader: ({ params, context }) =>

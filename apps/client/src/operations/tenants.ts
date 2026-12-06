@@ -1,6 +1,8 @@
-import { authMiddleware } from '#/lib/auth';
-import { PROTOCOL, ROOT_DOMAIN } from '#/lib/subdomain';
-import { tenantVmSchema } from '#/schema/tenants';
+import { mutationOptions, queryOptions } from '@tanstack/react-query';
+import { notFound } from '@tanstack/react-router';
+import { createServerFn } from '@tanstack/react-start';
+import { z } from 'zod';
+
 import { createHandoff } from '@portals/core/auth';
 import type { Session } from '@portals/core/auth';
 import {
@@ -16,10 +18,10 @@ import type {
   CreateTenantInput,
   UpdateTenantInput,
 } from '@portals/core/tenants/schema';
-import { mutationOptions, queryOptions } from '@tanstack/react-query';
-import { notFound } from '@tanstack/react-router';
-import { createServerFn } from '@tanstack/react-start';
-import { z } from 'zod';
+
+import { authMiddleware } from '#/lib/auth';
+import { PROTOCOL, ROOT_DOMAIN } from '#/lib/subdomain';
+import { tenantVmSchema } from '#/schema/tenants';
 
 export const tenantQueries = {
   all: () => ['tenants'] as const,

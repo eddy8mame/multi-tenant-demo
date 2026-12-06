@@ -1,5 +1,6 @@
-import base from '@portals/vitest-config';
 import { defineProject, mergeConfig } from 'vitest/config';
+
+import base from '@portals/vitest-config';
 
 export default mergeConfig(
   base,

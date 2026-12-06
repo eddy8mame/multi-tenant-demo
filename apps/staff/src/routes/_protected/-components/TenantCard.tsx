@@ -1,4 +1,5 @@
-import { tenantUrl } from '#/lib/domain';
+import { Trash2 } from 'lucide-react';
+
 import type { Tenant } from '@portals/core/tenants/schema';
 import { Button } from '@portals/ui/components/button';
 import {
@@ -19,7 +20,8 @@ import {
 } from '@portals/ui/components/dialog';
 import { Spinner } from '@portals/ui/components/spinner';
 import { themeVars } from '@portals/ui/utils/page-theme';
-import { Trash2 } from 'lucide-react';
+
+import { tenantUrl } from '#/lib/domain';
 
 export const cardClass =
   'gap-6 border text-base shadow-sm ring-0 [--card-spacing:--spacing(6)]';

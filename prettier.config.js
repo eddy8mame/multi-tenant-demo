@@ -10,7 +10,12 @@ const config = {
     'prettier-plugin-tailwindcss',
     '@trivago/prettier-plugin-sort-imports',
   ],
-  importOrder: ['^@core/(.*)$', '^@server/(.*)$', '^@ui/(.*)$', '^[./]'],
+  importOrder: [
+    '<THIRD_PARTY_MODULES>',
+    '^@portals/(.*)$',
+    '^#/(.*)$',
+    '^[./]',
+  ],
   importOrderSeparation: true,
   tailwindStylesheet: './packages/ui/src/styles/index.css',
 };

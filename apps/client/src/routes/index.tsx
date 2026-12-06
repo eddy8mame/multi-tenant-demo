@@ -1,6 +1,7 @@
+import { createFileRoute } from '@tanstack/react-router';
+
 import { ROOT_DOMAIN } from '#/lib/subdomain';
 import { SubdomainForm } from '#/routes/-components/SubdomainForm';
-import { createFileRoute } from '@tanstack/react-router';
 
 export const Route = createFileRoute('/')({
   component: Home,

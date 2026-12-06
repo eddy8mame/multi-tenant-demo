@@ -1,6 +1,8 @@
-import { PROTOCOL, ROOT_DOMAIN } from '#/lib/domain';
-import { Button } from '@portals/ui/components/button';
 import { useMutation } from '@tanstack/react-query';
+
+import { Button } from '@portals/ui/components/button';
+
+import { PROTOCOL, ROOT_DOMAIN } from '#/lib/domain';
 
 import { logoutFn } from '../-operations';
 

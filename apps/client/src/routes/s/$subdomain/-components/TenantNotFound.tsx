@@ -1,6 +1,7 @@
-import { PROTOCOL, ROOT_DOMAIN } from '#/lib/subdomain';
 import { subdomainSchema } from '@portals/core/tenants/schema';
 import { buttonVariants } from '@portals/ui/components/button';
+
+import { PROTOCOL, ROOT_DOMAIN } from '#/lib/subdomain';
 
 export function TenantNotFound({ subdomain }: { subdomain: string }) {
   const canCreate = subdomainSchema.safeParse(subdomain).success;

@@ -1,5 +1,6 @@
-import { subdomainNavLinkClass } from '#/routes/s/$subdomain/-components/SubdomainNav';
 import { useMutation } from '@tanstack/react-query';
+
+import { subdomainNavLinkClass } from '#/routes/s/$subdomain/-components/SubdomainNav';
 
 import { logoutFn } from '../-operations';
 

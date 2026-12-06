@@ -1,7 +1,3 @@
-import { PageNotFound } from '#/components/not-found/PageNotFound';
-import TanStackQueryDevtools from '#/integrations/tanstack-query/devtools';
-import { ROOT_DOMAIN } from '#/lib/subdomain';
-import appCss from '#/styles.css?url';
 import { TanStackDevtools } from '@tanstack/react-devtools';
 import type { QueryClient } from '@tanstack/react-query';
 import {
@@ -10,6 +6,11 @@ import {
   createRootRouteWithContext,
 } from '@tanstack/react-router';
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
+
+import { PageNotFound } from '#/components/not-found/PageNotFound';
+import TanStackQueryDevtools from '#/integrations/tanstack-query/devtools';
+import { ROOT_DOMAIN } from '#/lib/subdomain';
+import appCss from '#/styles.css?url';
 
 interface MyRouterContext {
   queryClient: QueryClient;

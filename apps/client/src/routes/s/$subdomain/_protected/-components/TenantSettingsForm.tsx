@@ -1,10 +1,7 @@
-import { FieldMessage, showError } from '#/components/form-fields/FieldMessage';
-import { IconPicker } from '#/components/form-fields/IconPicker';
-import { SubdomainInput } from '#/components/form-fields/SubdomainInput';
-import { ThemePicker } from '#/components/form-fields/ThemePicker';
-import { ROOT_DOMAIN } from '#/lib/subdomain';
-import { tenantMutations } from '#/operations/tenants';
-import type { TenantVm } from '#/schema/tenants';
+import { useForm } from '@tanstack/react-form';
+import { useMutation } from '@tanstack/react-query';
+import { useState } from 'react';
+
 import type { TenantError } from '@portals/core/tenants';
 import {
   emojiSchema,
@@ -15,9 +12,14 @@ import type { UpdateTenantInput } from '@portals/core/tenants/schema';
 import { Button } from '@portals/ui/components/button';
 import { Spinner } from '@portals/ui/components/spinner';
 import { MIN_CONTRAST, themeContrast } from '@portals/ui/utils/page-theme';
-import { useForm } from '@tanstack/react-form';
-import { useMutation } from '@tanstack/react-query';
-import { useState } from 'react';
+
+import { FieldMessage, showError } from '#/components/form-fields/FieldMessage';
+import { IconPicker } from '#/components/form-fields/IconPicker';
+import { SubdomainInput } from '#/components/form-fields/SubdomainInput';
+import { ThemePicker } from '#/components/form-fields/ThemePicker';
+import { ROOT_DOMAIN } from '#/lib/subdomain';
+import { tenantMutations } from '#/operations/tenants';
+import type { TenantVm } from '#/schema/tenants';
 
 type Values = Pick<TenantVm, 'subdomain' | 'emoji' | 'theme'>;
 type Changes = Omit<UpdateTenantInput, 'id'>;

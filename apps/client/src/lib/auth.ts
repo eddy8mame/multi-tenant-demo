@@ -1,8 +1,9 @@
-import { getSession } from '@portals/core/auth';
-import { getTenantBySubdomain } from '@portals/core/tenants';
 import { notFound, redirect } from '@tanstack/react-router';
 import { createMiddleware } from '@tanstack/react-start';
 import { getCookie, getRequestUrl } from '@tanstack/react-start/server';
+
+import { getSession } from '@portals/core/auth';
+import { getTenantBySubdomain } from '@portals/core/tenants';
 
 import { extractSubdomain } from './subdomain';
 

@@ -47,7 +47,7 @@ function TenantLayout() {
   return (
     <main
       style={themeVars(theme)}
-      className="relative flex min-h-screen flex-col bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground"
+      className='relative flex min-h-screen flex-col bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground'
     >
       <Outlet />
     </main>

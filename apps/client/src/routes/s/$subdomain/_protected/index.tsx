@@ -26,7 +26,7 @@ function TenantHome() {
         left={<LogoutButton />}
         right={
           <Link
-            to="/s/$subdomain/settings"
+            to='/s/$subdomain/settings'
             params={{ subdomain: tenant.subdomain }}
             className={subdomainNavLinkClass}
           >
@@ -35,13 +35,13 @@ function TenantHome() {
         }
       />
 
-      <div className="flex flex-1 items-center justify-center">
-        <div className="text-center">
-          <div className="mb-6 text-9xl">{tenant.emoji}</div>
-          <h1 className="text-4xl font-bold tracking-tight">
+      <div className='flex flex-1 items-center justify-center'>
+        <div className='text-center'>
+          <div className='mb-6 text-9xl'>{tenant.emoji}</div>
+          <h1 className='text-4xl font-bold tracking-tight'>
             Welcome to {tenant.subdomain}.{ROOT_DOMAIN}
           </h1>
-          <p className="mt-3 text-lg text-page-foreground/70">
+          <p className='mt-3 text-lg text-page-foreground/70'>
             This is your custom subdomain page
           </p>
         </div>

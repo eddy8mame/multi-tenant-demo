@@ -60,16 +60,16 @@ export function SubdomainForm() {
         e.stopPropagation();
         form.handleSubmit();
       }}
-      className="space-y-4"
+      className='space-y-4'
     >
       <form.Field
-        name="subdomain"
+        name='subdomain'
         validators={{
           onChange: subdomainSchema,
         }}
       >
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <SubdomainInput
               id={field.name}
               name={field.name}
@@ -83,7 +83,7 @@ export function SubdomainForm() {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Letters, numbers, and hyphens; 3 to 63 characters"
+              description='Letters, numbers, and hyphens; 3 to 63 characters'
             />
           </div>
         )}
@@ -93,10 +93,10 @@ export function SubdomainForm() {
         validators={{
           onChange: emojiSchema,
         }}
-        name="emoji"
+        name='emoji'
       >
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <IconPicker
               id={field.name}
               value={field.state.value}
@@ -107,15 +107,15 @@ export function SubdomainForm() {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Select an emoji to represent your subdomain"
+              description='Select an emoji to represent your subdomain'
             />
           </div>
         )}
       </form.Field>
 
-      <form.Field name="theme" validators={{ onChange: tenantThemeSchema }}>
+      <form.Field name='theme' validators={{ onChange: tenantThemeSchema }}>
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <form.Subscribe
               selector={(state) => ({
                 subdomain: state.values.subdomain,
@@ -135,7 +135,7 @@ export function SubdomainForm() {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Background colors for your subdomain page"
+              description='Background colors for your subdomain page'
               warning={
                 themeContrast(field.state.value) < MIN_CONTRAST
                   ? 'Text may be hard to read. Try two light or two dark colors'
@@ -147,7 +147,7 @@ export function SubdomainForm() {
       </form.Field>
 
       {mutation.error && (
-        <p className="text-sm text-red-500">
+        <p className='text-sm text-red-500'>
           Something went wrong. Please try again.
         </p>
       )}
@@ -161,9 +161,9 @@ export function SubdomainForm() {
       >
         {({ canSubmit, isSubmitting, isFilled }) => (
           <Button
-            type="submit"
-            size="lg"
-            className="w-full rounded-md px-4 shadow-xs hover:bg-primary/90"
+            type='submit'
+            size='lg'
+            className='w-full rounded-md px-4 shadow-xs hover:bg-primary/90'
             disabled={!canSubmit || !isFilled}
           >
             {isSubmitting ? <Spinner /> : 'Create Subdomain'}

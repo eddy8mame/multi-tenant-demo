@@ -42,20 +42,20 @@ function AdminDashboard() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground md:p-8">
-      <div className="relative space-y-6 p-4 md:p-8">
+    <div className='min-h-screen bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground md:p-8'>
+      <div className='relative space-y-6 p-4 md:p-8'>
         <DashboardHeader />
 
         {tenants.length === 0 ? (
           <Card className={cardClass}>
-            <CardContent className="py-8 text-center">
-              <p className="text-gray-500">
+            <CardContent className='py-8 text-center'>
+              <p className='text-gray-500'>
                 No subdomains have been created yet.
               </p>
             </CardContent>
           </Card>
         ) : (
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div className='grid gap-4 md:grid-cols-2 lg:grid-cols-3'>
             {tenants.map((tenant) => (
               <TenantCard
                 key={tenant.id}
@@ -71,7 +71,7 @@ function AdminDashboard() {
 
         {notice && (
           <div
-            role="status"
+            role='status'
             className={`fixed right-4 bottom-4 rounded border px-4 py-3 shadow-md ${
               notice.tone === 'success'
                 ? 'border-green-400 bg-green-100 text-green-700'

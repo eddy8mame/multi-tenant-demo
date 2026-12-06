@@ -37,13 +37,13 @@ function Login() {
           </a>
         }
       />
-      <div className="flex flex-1 flex-col items-center justify-center text-center">
-        <h1 className="text-4xl font-bold tracking-tight">
+      <div className='flex flex-1 flex-col items-center justify-center text-center'>
+        <h1 className='text-4xl font-bold tracking-tight'>
           Log in to {subdomain}.{ROOT_DOMAIN}
         </h1>
         <form
-          method="post"
-          className="mt-6 flex w-full max-w-xs flex-col items-center gap-3"
+          method='post'
+          className='mt-6 flex w-full max-w-xs flex-col items-center gap-3'
           onSubmit={(event) => {
             event.preventDefault();
             const password = new FormData(event.currentTarget).get('password');
@@ -52,32 +52,32 @@ function Login() {
         >
           {!import.meta.env.DEV && (
             <Input
-              type="password"
-              name="password"
-              aria-label="Demo password"
-              placeholder="Demo password"
-              autoComplete="current-password"
+              type='password'
+              name='password'
+              aria-label='Demo password'
+              placeholder='Demo password'
+              autoComplete='current-password'
               required
-              className="h-9 bg-card text-card-foreground"
+              className='h-9 bg-card text-card-foreground'
             />
           )}
           <Button
-            type="submit"
-            size="lg"
-            variant="outline"
-            className="px-4"
+            type='submit'
+            size='lg'
+            variant='outline'
+            className='px-4'
             disabled={login.isPending}
           >
             {login.isPending ? <Spinner /> : 'Log in'}
           </Button>
         </form>
         {login.data?.ok === false && (
-          <p role="alert" className="mt-3 text-sm">
+          <p role='alert' className='mt-3 text-sm'>
             Wrong password.
           </p>
         )}
         {login.error && (
-          <p role="alert" className="mt-3 text-sm">
+          <p role='alert' className='mt-3 text-sm'>
             Something went wrong. Please try again.
           </p>
         )}

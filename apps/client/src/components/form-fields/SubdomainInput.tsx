@@ -23,10 +23,10 @@ export function SubdomainInput({
   describedBy,
 }: SubdomainInputProps) {
   return (
-    <div className="space-y-2">
+    <div className='space-y-2'>
       <Label htmlFor={id}>Subdomain</Label>
-      <div className="flex items-center">
-        <div className="relative flex-1">
+      <div className='flex items-center'>
+        <div className='relative flex-1'>
           <Input
             id={id}
             name={name}
@@ -35,11 +35,11 @@ export function SubdomainInput({
             aria-describedby={describedBy}
             onBlur={onBlur}
             onChange={(e) => onChange(e.target.value)}
-            placeholder="your-subdomain"
-            className="h-9 w-full rounded-md rounded-r-none px-3 shadow-xs focus:z-10"
+            placeholder='your-subdomain'
+            className='h-9 w-full rounded-md rounded-r-none px-3 shadow-xs focus:z-10'
           />
         </div>
-        <span className="flex min-h-[36px] items-center rounded-r-md border border-l-0 border-input bg-gray-100 px-3 text-gray-500">
+        <span className='flex min-h-[36px] items-center rounded-r-md border border-l-0 border-input bg-gray-100 px-3 text-gray-500'>
           .{rootDomain}
         </span>
       </div>

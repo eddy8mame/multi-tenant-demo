@@ -69,7 +69,7 @@ export function IdleTimer() {
             </DialogDescription>
           </DialogHeader>
           <DialogFooter>
-            <Button variant="outline" onClick={() => void logout()}>
+            <Button variant='outline' onClick={() => void logout()}>
               Log out
             </Button>
             <Button onClick={stayLoggedIn}>Stay logged in</Button>

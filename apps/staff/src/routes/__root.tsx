@@ -43,10 +43,10 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
 
 function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-b from-page-from to-page-to p-4 text-center text-page-foreground">
-      <h1 className="text-3xl font-bold">Page not found</h1>
+    <main className='flex min-h-screen flex-col items-center justify-center bg-linear-to-b from-page-from to-page-to p-4 text-center text-page-foreground'>
+      <h1 className='text-3xl font-bold'>Page not found</h1>
       <Link
-        to="/"
+        to='/'
         className={buttonVariants({ size: 'lg', className: 'mt-6 px-4' })}
       >
         Go to dashboard
@@ -57,7 +57,7 @@ function NotFound() {
 
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang='en'>
       <head>
         <HeadContent />
       </head>

@@ -28,7 +28,7 @@ export function FieldMessage({
       : 'text-gray-500';
 
   return (
-    <p id={id} aria-live="polite" className={`text-xs ${color}`}>
+    <p id={id} aria-live='polite' className={`text-xs ${color}`}>
       <span
         key={problem ?? 'description'}
         className={`inline-block ${problem ? 'motion-safe:animate-shake' : ''}`}

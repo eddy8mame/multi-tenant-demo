@@ -9,7 +9,7 @@ interface SubdomainNavProps {
 }
 export function SubdomainNav({ left, right }: SubdomainNavProps) {
   return (
-    <nav aria-label="Subdomain" className="flex items-center justify-between">
+    <nav aria-label='Subdomain' className='flex items-center justify-between'>
       <div>{left}</div>
       <div>{right}</div>
     </nav>

@@ -42,7 +42,7 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
 
 function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground">
+    <main className='flex min-h-screen flex-col bg-linear-to-b from-page-from to-page-to p-4 text-page-foreground'>
       <PageNotFound host={ROOT_DOMAIN} />
     </main>
   );
@@ -50,7 +50,7 @@ function NotFound() {
 
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang='en'>
       <head>
         <HeadContent />
       </head>

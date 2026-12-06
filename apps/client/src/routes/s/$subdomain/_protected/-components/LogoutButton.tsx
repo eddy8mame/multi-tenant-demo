@@ -10,9 +10,9 @@ export function LogoutButton() {
   });
 
   return (
-    <div className="flex items-center gap-4">
+    <div className='flex items-center gap-4'>
       <button
-        type="button"
+        type='button'
         className={`${subdomainNavLinkClass} cursor-pointer`}
         disabled={logout.isPending}
         onClick={() => logout.mutate()}
@@ -20,7 +20,7 @@ export function LogoutButton() {
         log out
       </button>
       {logout.error && (
-        <p role="alert" className="text-sm">
+        <p role='alert' className='text-sm'>
           Couldn't log out. Please try again.
         </p>
       )}

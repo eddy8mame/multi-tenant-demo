@@ -27,25 +27,25 @@ export function ThemePicker({
   };
 
   return (
-    <div className="space-y-2">
+    <div className='space-y-2'>
       <Label id={`${id}-label`}>Theme</Label>
       <div
         aria-hidden
         style={themeVars(value)}
-        className="flex h-28 flex-col items-center justify-center rounded-md border border-input bg-linear-to-b from-page-from to-page-to text-page-foreground shadow-sm"
+        className='flex h-28 flex-col items-center justify-center rounded-md border border-input bg-linear-to-b from-page-from to-page-to text-page-foreground shadow-sm'
       >
-        <span className="text-3xl">{preview.emoji || '🙂'}</span>
-        <span className="mt-1 text-sm font-semibold">
+        <span className='text-3xl'>{preview.emoji || '🙂'}</span>
+        <span className='mt-1 text-sm font-semibold'>
           {preview.subdomain || 'your-subdomain'}.{preview.rootDomain}
         </span>
       </div>
 
-      <div className="grid grid-cols-2 gap-2">
+      <div className='grid grid-cols-2 gap-2'>
         {(['from', 'to'] as const).map((stop) => (
-          <div key={stop} className="space-y-1">
+          <div key={stop} className='space-y-1'>
             <span
               id={`${id}-${stop}-label`}
-              className="block text-xs text-gray-500"
+              className='block text-xs text-gray-500'
             >
               {stop === 'from' ? 'Top' : 'Bottom'}
             </span>
@@ -56,10 +56,10 @@ export function ThemePicker({
               aria-labelledby={`${id}-label ${id}-${stop}-label`}
               aria-describedby={describedBy}
             >
-              <ColorPickerTrigger className="h-9 w-full justify-between rounded-md shadow-xs" />
+              <ColorPickerTrigger className='h-9 w-full justify-between rounded-md shadow-xs' />
               <ColorPickerContent
                 side={stop === 'from' ? 'left' : 'right'}
-                align="center"
+                align='center'
                 sideOffset={8}
               />
             </ColorPicker>

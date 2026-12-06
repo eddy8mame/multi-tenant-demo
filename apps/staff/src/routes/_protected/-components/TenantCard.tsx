@@ -38,9 +38,9 @@ export function TenantCard({ tenant, isDeleting, onDelete }: TenantCardProps) {
       style={themeVars(tenant.theme)}
       className={`${cardClass} bg-linear-to-b from-page-from to-page-to text-page-foreground`}
     >
-      <CardHeader className="pb-2">
-        <div className="flex items-center justify-between">
-          <CardTitle className="text-xl leading-none font-semibold">
+      <CardHeader className='pb-2'>
+        <div className='flex items-center justify-between'>
+          <CardTitle className='text-xl leading-none font-semibold'>
             {tenant.subdomain}
           </CardTitle>
           <Dialog>
@@ -48,14 +48,14 @@ export function TenantCard({ tenant, isDeleting, onDelete }: TenantCardProps) {
               disabled={isDeleting}
               render={
                 <Button
-                  variant="ghost"
-                  size="icon-lg"
+                  variant='ghost'
+                  size='icon-lg'
                   aria-label={`Delete ${tenant.subdomain}`}
-                  className="text-page-foreground/70 hover:bg-page-foreground/10 hover:text-page-foreground"
+                  className='text-page-foreground/70 hover:bg-page-foreground/10 hover:text-page-foreground'
                 />
               }
             >
-              {isDeleting ? <Spinner /> : <Trash2 className="h-5 w-5" />}
+              {isDeleting ? <Spinner /> : <Trash2 className='h-5 w-5' />}
             </DialogTrigger>
             <DialogContent showCloseButton={false}>
               <DialogHeader>
@@ -65,11 +65,11 @@ export function TenantCard({ tenant, isDeleting, onDelete }: TenantCardProps) {
                 </DialogDescription>
               </DialogHeader>
               <DialogFooter>
-                <DialogClose render={<Button variant="outline" />}>
+                <DialogClose render={<Button variant='outline' />}>
                   Cancel
                 </DialogClose>
                 <DialogClose
-                  render={<Button variant="destructive" />}
+                  render={<Button variant='destructive' />}
                   onClick={onDelete}
                 >
                   Delete
@@ -80,18 +80,18 @@ export function TenantCard({ tenant, isDeleting, onDelete }: TenantCardProps) {
         </div>
       </CardHeader>
       <CardContent>
-        <div className="flex items-center justify-between">
-          <div className="text-4xl">{tenant.emoji}</div>
-          <div className="text-sm text-page-foreground/70">
+        <div className='flex items-center justify-between'>
+          <div className='text-4xl'>{tenant.emoji}</div>
+          <div className='text-sm text-page-foreground/70'>
             Created: {createdDate.format(tenant.createdAt)}
           </div>
         </div>
-        <div className="mt-4">
+        <div className='mt-4'>
           <a
             href={tenantUrl(tenant.subdomain)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-medium underline-offset-4 hover:underline"
+            target='_blank'
+            rel='noopener noreferrer'
+            className='text-sm font-medium underline-offset-4 hover:underline'
           >
             Visit subdomain →
           </a>

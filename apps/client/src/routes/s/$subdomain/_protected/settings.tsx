@@ -24,7 +24,7 @@ function TenantSettings() {
       <SubdomainNav
         left={
           <Link
-            to="/s/$subdomain"
+            to='/s/$subdomain'
             params={{ subdomain: tenant.subdomain }}
             className={subdomainNavLinkClass}
           >
@@ -33,16 +33,16 @@ function TenantSettings() {
         }
       />
 
-      <div className="flex flex-1 items-center justify-center">
-        <div className="w-full max-w-md space-y-8">
-          <div className="text-center">
-            <h1 className="text-4xl font-bold tracking-tight">Settings</h1>
-            <p className="mt-3 text-lg text-page-foreground/70">
+      <div className='flex flex-1 items-center justify-center'>
+        <div className='w-full max-w-md space-y-8'>
+          <div className='text-center'>
+            <h1 className='text-4xl font-bold tracking-tight'>Settings</h1>
+            <p className='mt-3 text-lg text-page-foreground/70'>
               Change your subdomain, icon, and theme
             </p>
           </div>
 
-          <div className="rounded-lg bg-card p-6 text-card-foreground shadow-md">
+          <div className='rounded-lg bg-card p-6 text-card-foreground shadow-md'>
             <TenantSettingsForm key={tenant.id} tenant={tenant} />
           </div>
         </div>

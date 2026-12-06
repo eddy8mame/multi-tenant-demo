@@ -102,11 +102,11 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
         e.stopPropagation();
         void form.handleSubmit();
       }}
-      className="space-y-4"
+      className='space-y-4'
     >
-      <form.Field name="subdomain" validators={{ onChange: subdomainSchema }}>
+      <form.Field name='subdomain' validators={{ onChange: subdomainSchema }}>
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <SubdomainInput
               id={field.name}
               name={field.name}
@@ -120,15 +120,15 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Changing it moves your page to the new address"
+              description='Changing it moves your page to the new address'
             />
           </div>
         )}
       </form.Field>
 
-      <form.Field name="emoji" validators={{ onChange: emojiSchema }}>
+      <form.Field name='emoji' validators={{ onChange: emojiSchema }}>
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <IconPicker
               id={field.name}
               value={field.state.value}
@@ -139,15 +139,15 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Select an emoji to represent your subdomain"
+              description='Select an emoji to represent your subdomain'
             />
           </div>
         )}
       </form.Field>
 
-      <form.Field name="theme" validators={{ onChange: tenantThemeSchema }}>
+      <form.Field name='theme' validators={{ onChange: tenantThemeSchema }}>
         {(field) => (
-          <div className="space-y-2">
+          <div className='space-y-2'>
             <form.Subscribe
               selector={(state) => ({
                 subdomain: state.values.subdomain,
@@ -167,7 +167,7 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
             <FieldMessage
               id={`${field.name}-message`}
               meta={field.state.meta}
-              description="Background colors for your subdomain page"
+              description='Background colors for your subdomain page'
               warning={
                 themeContrast(field.state.value) < MIN_CONTRAST
                   ? 'Text may be hard to read. Try two light or two dark colors'
@@ -178,7 +178,7 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
         )}
       </form.Field>
 
-      {saveError && <p className="text-sm text-red-500">{saveError}</p>}
+      {saveError && <p className='text-sm text-red-500'>{saveError}</p>}
 
       <form.Subscribe
         selector={(state) => ({
@@ -189,9 +189,9 @@ export function TenantSettingsForm({ tenant }: { tenant: TenantVm }) {
       >
         {({ canSubmit, isSubmitting, hasChanges }) => (
           <Button
-            type="submit"
-            size="lg"
-            className="w-full rounded-md px-4 shadow-xs hover:bg-primary/90"
+            type='submit'
+            size='lg'
+            className='w-full rounded-md px-4 shadow-xs hover:bg-primary/90'
             disabled={!canSubmit || !hasChanges}
           >
             {isSubmitting ? (

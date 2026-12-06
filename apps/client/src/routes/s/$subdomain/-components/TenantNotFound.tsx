@@ -6,12 +6,12 @@ export function TenantNotFound({ subdomain }: { subdomain: string }) {
   const canCreate = subdomainSchema.safeParse(subdomain).success;
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-b from-page-from to-page-to p-4 text-center">
-      <h1 className="text-4xl font-bold tracking-tight text-gray-900">
-        <span className="text-blue-600">{subdomain}</span>.{ROOT_DOMAIN} doesn't
+    <main className='flex min-h-screen flex-col items-center justify-center bg-linear-to-b from-page-from to-page-to p-4 text-center'>
+      <h1 className='text-4xl font-bold tracking-tight text-gray-900'>
+        <span className='text-blue-600'>{subdomain}</span>.{ROOT_DOMAIN} doesn't
         exist
       </h1>
-      <p className="mt-3 text-lg text-gray-600">
+      <p className='mt-3 text-lg text-gray-600'>
         {canCreate
           ? "This subdomain hasn't been created yet."
           : "This subdomain isn't available."}

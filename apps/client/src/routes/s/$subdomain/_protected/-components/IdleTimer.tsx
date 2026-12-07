@@ -11,10 +11,11 @@ import {
   DialogTitle,
 } from '@portals/ui/components/dialog';
 
+import { formatMinSec, useSecondsLeft } from '../-hooks/useSecondsLeft';
 import { keepAliveFn, logoutFn } from '../-operations';
-import { CursorCountdown } from './CursorCountdown';
 
 const MINUTE = 60_000;
+const PROMPT_BEFORE_IDLE = 2 * MINUTE;
 const TIMEOUT = 3 * MINUTE;
 
 function goToLogin() {
@@ -55,7 +56,6 @@ export function IdleTimer() {
 
   return (
     <>
-      <CursorCountdown timeout={TIMEOUT} getRemainingTime={getRemainingTime} />
       <Dialog
         open={isWarningOpen}
         onOpenChange={(open) => {
@@ -66,7 +66,9 @@ export function IdleTimer() {
           <DialogHeader>
             <DialogTitle>Still there?</DialogTitle>
             <DialogDescription>
-              You'll be logged out in 2 minutes. Unsaved changes will be lost.
+              You'll be logged out in{' '}
+              <DialogCountdown getRemainingTime={getRemainingTime} />. Unsaved
+              changes will be lost.
             </DialogDescription>
           </DialogHeader>
           <DialogFooter>
@@ -78,5 +80,21 @@ export function IdleTimer() {
         </DialogContent>
       </Dialog>
     </>
+  );
+}
+
+function DialogCountdown({
+  getRemainingTime,
+}: {
+  getRemainingTime: () => number;
+}) {
+  const secondsLeft = useSecondsLeft(
+    getRemainingTime,
+    PROMPT_BEFORE_IDLE / 1000,
+  );
+  return (
+    <span className='tabular-nums text-red-700'>
+      {formatMinSec(secondsLeft)}
+    </span>
   );
 }

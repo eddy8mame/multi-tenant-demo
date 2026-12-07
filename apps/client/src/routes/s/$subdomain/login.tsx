@@ -40,7 +40,7 @@ function Login() {
         }
       />
       <div className='flex flex-1 flex-col items-center justify-center text-center'>
-        <h1 className='text-4xl font-bold tracking-tight'>
+        <h1 className='text-4xl font-semibold tracking-tight'>
           Log in to {subdomain}.{ROOT_DOMAIN}
         </h1>
         <form

@@ -39,7 +39,7 @@ function TenantHome() {
       <div className='flex flex-1 items-center justify-center'>
         <div className='text-center'>
           <div className='mb-6 text-9xl'>{tenant.emoji}</div>
-          <h1 className='text-4xl font-bold tracking-tight'>
+          <h1 className='text-4xl font-semibold tracking-tight'>
             Welcome to {tenant.subdomain}.{ROOT_DOMAIN}
           </h1>
           <p className='mt-3 text-lg text-page-foreground/70'>

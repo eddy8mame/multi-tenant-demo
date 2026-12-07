@@ -14,7 +14,7 @@ export function DashboardHeader() {
 
   return (
     <div className='mb-8 flex items-center justify-between'>
-      <h1 className='text-3xl font-bold'>Subdomain Management</h1>
+      <h1 className='text-3xl font-semibold'>Subdomain Management</h1>
       <div className='flex items-center gap-4'>
         <a
           href={`${PROTOCOL}://${ROOT_DOMAIN}`}

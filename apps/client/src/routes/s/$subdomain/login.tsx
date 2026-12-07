@@ -60,14 +60,13 @@ function Login() {
               placeholder='Demo password'
               autoComplete='current-password'
               required
-              className='h-9 bg-card text-card-foreground'
+              className='h-10 bg-card text-card-foreground min-w-3xs text-base'
             />
           )}
           <Button
             type='submit'
             size='lg'
-            variant='outline'
-            className='px-4'
+            className='px-4 text-base min-w-3xs'
             disabled={login.isPending}
           >
             {login.isPending ? <Spinner /> : 'Log in'}
